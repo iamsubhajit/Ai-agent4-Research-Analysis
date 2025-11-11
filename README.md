@@ -1,6 +1,6 @@
 # 🔍 Research & Analysis Agent
 
-**Created by: Syed Jibbran Ali**  
+**Created by: Subhajit Maity**  
 **Open Source (No License)**  
 **Version: 1.0.0**
 
