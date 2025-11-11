@@ -15,7 +15,7 @@ def load_config():
         return {
             "agent_name": "Research & Analysis Agent",
             "version": "1.0.0",
-            "created_by": "Syed Jibbran Ali"
+            "created_by": "Subhajit Maity"
         }
 
 def example_1_ev_market_trends():

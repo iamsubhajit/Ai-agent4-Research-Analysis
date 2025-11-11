@@ -2,7 +2,7 @@
     "agent_name": "Research & Analysis Agent",
     "version": "1.0.0",
     "description": "Intelligent assistant specialized in data gathering, analysis, and market research",
-    "created_by": "Syed Jibbran Ali",
+    "created_by": "Subhajit Maity",
     "license": "Open Source (No License)",
     "trusted_sources": {
         "news": [

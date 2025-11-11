@@ -298,7 +298,7 @@ python query_interface.py
 ```
 🔍 Research & Analysis Agent - Query Interface
 ============================================================
-Created by: Syed Jibbran Ali
+Created by: Subhajit Maity
 ============================================================
 
 📋 Available Query Types:
@@ -1066,7 +1066,7 @@ Research & Analysis Agent - Simple Demo
 ==================================================
 Agent: Research & Analysis Agent
 Version: 1.0.0
-Created by: Syed Jibbran Ali
+Created by: Subhajit Maity
 Date: 2025-10-05 12:29:18
 ==================================================
 
@@ -1209,7 +1209,7 @@ flowchart TD
 #!/usr/bin/env python3
 """
 Custom Analysis Script
-Created by: Syed Jibbran Ali
+Created by: Subhajit Maity
 """
 
 from research_agent import ResearchAgent
@@ -1356,7 +1356,7 @@ graph LR
 - 🧪 Test APIs: `python test_api_keys.py`
 
 ### Contributing
-This is an open-source project created by Syed Jibbran Ali. Feel free to:
+This is an open-source project created by Subhajit Maity. Feel free to:
 - Report bugs
 - Suggest features
 - Improve documentation
@@ -1375,5 +1375,5 @@ python query_interface.py
 
 ---
 
-**Created with ❤️ by Syed Jibbran Ali**  
+**Created with ❤️ by Subhajit Maity**  
 **Open Source • No License • Free to Use**
